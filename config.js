@@ -1,0 +1,23 @@
+export const nameBand = 'SPEKTREM';
+export const nameSongs = [
+	"SHINE", /*1*/
+	"STUTTERFLY", /*2*/
+	"SHINE (GABRIEL DREW & BLOOM REMIX)", /*3*/
+	"MILES ABOVE YOU", /*4*/
+	"SHINE (ALWAYS MIRIN REMIX)", /*5*/
+	"ANTHEM OF NEW SCHOOL", /*6*/
+	"STORY OF THE SUMMER", /*7*/
+	"MOMENT V. MEMORY", /*8*/
+	"STARING AT THE WORLD", /*9*/
+	"OUT OF THIS DARK", /*10*/
+	"HOPE", /*11*/
+	"SOMEWHERE LIKE MEXICO", /*12*/
+	"MILES ABOVE YOU PT. II", /*13*/
+	"I WILL RETURN", /*14*/
+	"DON'T LOOK DOWN", /*15*/
+	"LORETTA (ORIGINAL MIX)", /*16*/
+	"IN A DREAM (ALBUM MIX)", /*17*/
+	"DIRTYBUZZ", /*18*/
+	"SUGAR", /*19*/
+	"CORR", /*20*/
+]
